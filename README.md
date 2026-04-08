@@ -1,7 +1,7 @@
-🕰️ Chronova_AI — Multi‑Agent Intelligent Assistant System
+🕰️ **Chronova_AI** — Multi‑Agent Intelligent Assistant System
 Chronova_AI is a scalable multi-agent AI platform designed to orchestrate intelligent agents that collaborate to automate workflows, respond to queries, and deliver context-aware assistance using cutting-edge AI technologies.
 
-✨ Key Capabilities
+✨ **Key Capabilities**
 
 🤝 Multi-agent collaboration for complex task execution
 🗣️ Natural language interaction with intelligent reasoning
@@ -12,7 +12,7 @@ Chronova_AI is a scalable multi-agent AI platform designed to orchestrate intell
 📈 Built for extensibility, scalability, and production use
 
 
-🧰 Technology Stack
+🧰 **Technology Stack**
 
 Python
 FastAPI
@@ -23,7 +23,7 @@ Google Cloud Run
 
 
 
-📁 Directory Layout
+📁 **Directory Layout**
 .
 ├── main.py            # Application entry point
 ├── requirements.txt   # Python dependencies
@@ -33,27 +33,30 @@ Google Cloud Run
 └── README.md
 
 
-⚙️ Installation Guide
+⚙️ **Installation Guide**
 Clone the repository and install dependencies:
 Shellgit clone https://github.com/ishivatiwari/Chronova_AI.git pip install -r requirements.txtShow more lines
 
-▶️ Run Locally
+▶️ **Run Locally**
+
 Start the development server:
 Shelluvicorn main:app --reloadShow more lines
 Once running, access the API or UI using the local server URL.
 
-☁️ Deploying to Google Cloud Run
+☁️ **Deploying to Google Cloud Run**
+
 Chronova_AI supports seamless deployment via Google ADK:
 Shelluvx --from google-adk==1.14.0 \adk deploy cloud_run \  --project=$PROJECT_ID \  --region=us-central1 \  --service_name=chronova-ai \  --with_ui \  . \  -- \  --service-account=$SERVICE_ACCOUNTShow more lines
 
-🔐 Environment Configuration
+🔐**Environment Configuration**
+
 Create a .env file and populate it with:
 PROJECT_ID=your-gcp-project-id
 GOOGLE_APPLICATION_CREDENTIALS=path-to-service-account.json
 
 Ensure the service account has the required Cloud Run and AI permissions.
 
-🧪 How to Use
+🧪 **How to Use**
 
 Launch the server (locally or on Cloud Run)
 Open the exposed endpoint or UI
@@ -61,7 +64,7 @@ Interact with Chronova_AI and its agents in natural language
 Extend agents or tools as needed
 
 
-🤝 Contributing
+🤝 **Contributing**
 Contributions are welcome!
 For major enhancements, please open an issue first to discuss your proposal.
 
