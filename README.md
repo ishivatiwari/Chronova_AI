@@ -21,7 +21,7 @@ Uvicorn
 Pydantic
 Google Cloud Run
 
-https://github.com/user-attachments/assets/092fc73c-e8fd-497c-800e-408842a8cb38
+
 
 📁 Directory Layout
 .
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/092fc73c-e8fd-497c-800e-408842a8cb38
 
 ⚙️ Installation Guide
 Clone the repository and install dependencies:
-Shellgit clone https://github.com/abhishekmsm51w-star/taskify11.gitcd taskify11pip install -r requirements.txtShow more lines
+Shellgit clone https://github.com/ishivatiwari/Chronova_AI.git pip install -r requirements.txtShow more lines
 
 ▶️ Run Locally
 Start the development server:
