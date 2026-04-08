@@ -1,0 +1,7 @@
+google-adk
+google-cloud-firestore
+google-cloud-aiplatform
+fastapi
+uvicorn
+pydantic
+python-dotenv
